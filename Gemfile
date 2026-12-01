@@ -8,7 +8,10 @@ DECIDIM_VERSION = { git: "https://github.com/CodiTramuntana/decidim.git", branch
 
 gem "decidim", DECIDIM_VERSION
 gem "decidim-cdtb", git: "https://github.com/CodiTramuntana/decidim-module-cdtb.git", branch: "main"
+gem "decidim-collaborative_texts", DECIDIM_VERSION
 gem "decidim-decidim_awesome", "~> 0.14.0"
+gem "decidim-elections", DECIDIM_VERSION
+gem "decidim-templates", DECIDIM_VERSION
 gem "decidim-term_customizer", git: "https://github.com/mainio/decidim-module-term_customizer", branch: "release/0.31-stable"
 
 gem "daemons"
