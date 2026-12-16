@@ -1,6 +1,9 @@
 # frozen_string_literal: true
 
 Decidim.configure do |config|
+  # The email that will be used as sender in all emails from Decidim
+  config.mailer_sender = Decidim::Env.new("DECIDIM_MAILER_SENDER", "change-me@example.org").to_s
+
   # Sets the list of available locales for the whole application.
   #
   # When an organization is created through the System area, system admins will
